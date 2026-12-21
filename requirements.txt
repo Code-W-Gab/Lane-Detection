@@ -1,2 +1,10 @@
-opencv-python>=4.8,<5
-numpy>=1.26,<3
+# For GPU training install a compatible CUDA PyTorch build first.
+ultralytics>=8.4,<9
+Pillow
+PyYAML
+numpy
+matplotlib
+scikit-learn
+opencv-python
+torch
+torchvision
