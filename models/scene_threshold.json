@@ -1,0 +1,7 @@
+{
+  "threshold": 0.7,
+  "selection": "validation_macro_f1",
+  "validation_macro_f1": 1.0,
+  "dataset_sha256": "471d527dc4212fb2c1a749b639bbdad657749d33093e1c5143432630e99b0bfb",
+  "best_sha256": "9a70a21ec64f12d55f46b66afd06a396f424d2df6ceb06ef339d09d438995525"
+}

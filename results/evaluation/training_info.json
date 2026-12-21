@@ -1,0 +1,15 @@
+{
+  "python": "3.11.9",
+  "torch": "2.14.1+cu130",
+  "ultralytics": "8.4.246",
+  "cuda": "13.0",
+  "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "vram_gib": 4.0,
+  "dataset_sha256": "471d527dc4212fb2c1a749b639bbdad657749d33093e1c5143432630e99b0bfb",
+  "best_sha256": "9a70a21ec64f12d55f46b66afd06a396f424d2df6ceb06ef339d09d438995525",
+  "provenance_confirmed": true,
+  "annotations_confirmed": true,
+  "epochs_requested": 50,
+  "batch": 8,
+  "seed": 42
+}

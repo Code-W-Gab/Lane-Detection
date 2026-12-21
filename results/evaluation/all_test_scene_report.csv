@@ -1,0 +1,9 @@
+category,precision,recall,f1-score,support,accuracy
+straight,1.0,1.0,1.0,70.0,
+left_curve,1.0,1.0,1.0,70.0,
+right_curve,1.0,1.0,1.0,70.0,
+intersection,1.0,1.0,1.0,70.0,
+no_visible_path,1.0,1.0,1.0,70.0,
+accuracy,,,,,1.0
+macro avg,1.0,1.0,1.0,350.0,
+weighted avg,1.0,1.0,1.0,350.0,

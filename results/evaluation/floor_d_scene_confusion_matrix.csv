@@ -1,0 +1,6 @@
+true / predicted,straight,left_curve,right_curve,intersection,no_visible_path
+straight,40,0,0,0,0
+left_curve,0,40,0,0,0
+right_curve,0,0,40,0,0
+intersection,0,0,0,40,0
+no_visible_path,0,0,0,0,40
